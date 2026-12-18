@@ -160,9 +160,3 @@ Run `mvn test`, then record your results here before submitting.
 
 **Restart check (manual):** start the app, create the sample profile and listing, stop it (Ctrl+C), start it again,
 then `GET /api/profiles` and `GET /api/listings/by-owner/1`. Both records should still be returned.
-
-## Submission checklist
-
-1. Push the code and this README to your GitHub repository and give the instructor access.
-2. In the Lab 02 form enter your full name, SST email and SST roll number exactly as in SST records.
-3. Provide the repository URL and the **full** commit hash (`git rev-parse HEAD`) of the commit to grade, and confirm it is pushed.
